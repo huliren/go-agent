@@ -1,0 +1,4 @@
+app_name: go-agent
+version: 0.1.0
+env: local
+model: gpt-4.1-mini
